@@ -13,12 +13,12 @@ output:
 
 
 
-01:940:658:01 - Spring 2025  
+01:940:658:01 - Spring 2027  
 Meetings: Mondays, 10:20--13:20  
 
 Professor: Joseph V. Casillas, PhD  
 Email: \href{mailto:joseph.casillas@rutgers.edu}{joseph.casillas@rutgers.edu}  
-Office: AB 5174  
+Office: AB 5181  
 Office hours: by appointment
 
 **Note**: Readings must be completed *before* the class that occurs in the assigned week (i.e., readings assigned for week 2 will be discussed *in* the week 2 class, thus they should be read *before*).
